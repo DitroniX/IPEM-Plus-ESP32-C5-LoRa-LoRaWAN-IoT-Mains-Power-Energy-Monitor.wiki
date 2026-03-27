@@ -10,7 +10,7 @@ Most users use a Bell Transformer, such as a GreenBrook DAT01A. or TLC TC TR7.  
 
 ## AC Current
 
-[AC Current Monitoring](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Current-and-Power-Monitoring)
+[AC Current Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring)
 
 ## Inputs
 
