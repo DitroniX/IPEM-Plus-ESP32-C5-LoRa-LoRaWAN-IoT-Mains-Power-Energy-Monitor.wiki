@@ -1,11 +1,16 @@
 The **IPEM Plus** ESP32-C5 | LoRa | IoT Mains Power Energy Monitor, has been designed to be flexible and whilst providing Energy Monitoring functionality, it also has other options for experimenting.
 
-The boards have a four input terminal block, which allows you to provide a _low voltage_ AC 'signal' which is used by the ATM90E36, to synchronise the mains electricity sinewave and determine the flow of energy, i.e. import and export.
+## AC Voltage Inputs
 
+The boards have a four input terminal block, which allows you to provide a _low voltage_ AC 'signal' which is used by the ATM90E36, to synchronise the mains electricity sinewave and determine the flow of energy, i.e. import and export.
 
 A low voltage AC signal (8 to 12V AC RMS), is typically provided, for safety reasons, via SELV mains transformer.  
 
 Most users use a Bell Transformer, such as a GreenBrook DAT01A. or TLC TC TR7.   You could use a 'wall wart' type power supply but this MUST be an AC _transformer _type and NOT a switched mode.
+
+## AC Current
+
+[AC Current Monitoring](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Current-and-Power-Monitoring)
 
 ## Inputs
 
