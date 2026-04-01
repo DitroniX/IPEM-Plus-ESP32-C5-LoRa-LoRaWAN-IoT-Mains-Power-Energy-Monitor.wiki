@@ -30,6 +30,8 @@ The same applies to when measuring split, or three phase supplies.   You need to
 
 This typically is by using a CT (Current Transformer), Current Clamp which can measure up to around 100A.   This normally is a split core, such as using the popular YHDC SCT-013 100A-50mA.
 
+Clip on Current Transformers are non-invasive current sensing and are suitable for whole-house, multi-circuit, or solar monitoring.
+
 ![YHDC SCT-013 100A-50mA](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT-013%20100A-50mA.JPG)
 
 The YHDC CT Clamps are available in a number of current ranges. although the 100A-50mA works well in most installations.
@@ -52,6 +54,8 @@ The advantages of Rogowski coils, is that that are flexible air-core sensors, pr
 
 These allow for the cable to pass through the center hole. As such, installation is not as easy as the clip on CT clamps. However, they are smaller and should fit inside the consumer unit, so on separate circuits.
 
+Through Hole Current Transformers are non-invasive current sensing and are suitable for whole-building, industrial, multi-circuit, or solar monitoring.
+
 [PA3202NL Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PA320xNL_Series_DS.pdf)
 
 ![PA3202NL](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PA3202NL%20Transformer%20Pulse%20Electronics.jpg)
@@ -59,5 +63,7 @@ These allow for the cable to pass through the center hole. As such, installation
 **Rogowski Flexible Current Transformer Example**
 
 These flexible current transformers are generally used for high current measuring and are not that ideal for typical domestic or offices etc. due to the size.
+
+Rogowski Current Transformers are non-invasive current sensing and are suitable for whole-building, industrial, multi-circuit, or solar monitoring.
 
 ![Rogowski](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Rogowski%20Current%20Transofrmer%20Coil.jpg))
