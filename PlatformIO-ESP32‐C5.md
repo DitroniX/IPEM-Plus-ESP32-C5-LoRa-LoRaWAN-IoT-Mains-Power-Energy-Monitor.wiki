@@ -29,11 +29,11 @@ or
 	; monitor_port = COM68
 
 
-# PlatformIO Errors
+# Potential Platform IO Errors when initially configuring the ESP32-C5
 
 ## Information below is at the users risk
 
-These are examples which I used to resolve the errors but cannot guarantee it will resolve your installations.
+These are examples which I used to resolve the errors when initially configuring a project for the ESP32-C5 but cannot guarantee it will resolve your installations.
 
 Once the corrupted packages were removed from the folder, I found it was necessary to reboot the computer, and once PIO was restarted, with the above examples, PIO automatically rebuilt and all worked fine.
 
