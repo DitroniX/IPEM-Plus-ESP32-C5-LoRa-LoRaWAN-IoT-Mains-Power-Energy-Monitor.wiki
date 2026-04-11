@@ -20,6 +20,6 @@ Use the [download raw file] to save the XLS file locally.
 
 #  Updates
 - 260410 Updated for IPEM Plus and ATM90E36
-- 250823 Initial Document Uploaded to EPEM GitHub
+- 250823 Initial Document Uploaded to [EPEM](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32-ATM90E36-Registers) GitHub
 
 Dave Williams, DitroniX
