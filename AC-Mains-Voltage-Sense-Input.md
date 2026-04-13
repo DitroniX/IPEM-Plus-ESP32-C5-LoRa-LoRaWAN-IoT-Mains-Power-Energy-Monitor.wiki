@@ -18,7 +18,7 @@ These low voltage AC signal connections go to the ATM90E36 ATM_V1P, ATM_V2P and 
 
 The AC inputs are used for sensing the mains 50Hz to 60Hz sinewave and from this, the ATM90E36 can both detect, along with monitoring the current AC sinewave, the direction of current flow. For example, importing energy or exporting energy.
 
-Connections are:
+AC Voltage Input Connections are:
 
 * 1 - Phase 1
 * 2 - Phase 2
