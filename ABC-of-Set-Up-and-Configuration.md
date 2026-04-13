@@ -88,6 +88,8 @@ The ideal cable is CAT5 Ethernet cable, as this has four twisted pairs and is al
 
 If using CAT5, you only need to use ONE pair and this cable can be up to around 100M long!  This obviously depends on your installation but long runs work fine and is a cheap way to extend the cable length.
 
+It is also possible to connect a current sensor to each pair, so up to four pairs, one a single cable.
+
 # Configurations
 
 ## [Single Phases](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations#single-phase)
