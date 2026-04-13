@@ -1,5 +1,14 @@
 **It is important to understand the ABC basics** of **IPEM Plus** and how the board safely measures a range of information from your Mains Electricity installation.
 
+
+# Connections
+
+![IPEM Plus Connections](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM-Plus-Terminal-Connections.png)
+
+# Jumpers
+
+A range of jumper configurations are made available.  [Further details](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations)
+
 # Measurement Options
 
 The **IPEM Plus** is capable of measuring a range of Mains electrical  installation configurations.
