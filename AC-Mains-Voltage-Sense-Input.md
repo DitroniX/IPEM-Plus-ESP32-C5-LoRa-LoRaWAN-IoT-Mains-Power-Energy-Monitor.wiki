@@ -6,7 +6,7 @@ The boards have a four input terminal block, which allows you to provide a _low 
 
 A low voltage AC signal (8 to 12V AC RMS), is typically provided, for safety reasons, via SELV mains transformer.  
 
-Most users use a Bell Transformer, such as a GreenBrook DAT01A. or TLC TC TR7.   You could use a 'wall wart' type power supply but this MUST be an AC _transformer _type and NOT a switched mode.
+Most users use a Bell Transformer, such as a GreenBrook DAT01A. or TLC TC TR7.   You could use a 'wall wart' type AC power supply but this MUST be an AC _transformer _type and NOT a switched mode.
 
 ## AC Current
 
