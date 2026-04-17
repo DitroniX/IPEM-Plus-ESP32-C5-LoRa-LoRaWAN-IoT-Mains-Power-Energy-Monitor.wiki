@@ -8,6 +8,10 @@ A low voltage AC signal (8 to 12V AC RMS), is typically provided, for safety rea
 
 Most users use a Bell Transformer, such as a GreenBrook DAT01A. or TLC TC TR7.   You could use a 'wall wart' type AC power supply but this MUST be an AC _transformer _type and NOT a switched mode.
 
+### Jumpers
+
+[Jumpers](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations) are used to configure the type of Voltage and current use.
+
 ## AC Current
 
 [AC Current Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring)
