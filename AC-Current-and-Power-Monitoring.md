@@ -2,6 +2,61 @@ AC Mains Current on the **IPEM Plus**, is safely monitored using an inductive no
 
 ![IPEM Plus - Current Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20-%20Current%20Monitoring.png)
 
+## Current Measurement and Cables
+
+AC Current measurement is provided via CT Current Clamps, Current Transformers, or Rogowski Coils.  This electrical 'signal' is then passed to the ATM90E36, via a cable.  
+
+The [ATM90E36 has seven ADC's](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/ATM90E36A%20Block%20Diagram.png), which are analogue to digital convertors.  These convert the analogue signals into digital signals which the ATM chip can then process and produce meaningful information.
+
+* Four ADC's for AC current (Current 1, 2, 3 and N)
+* Three ADC's for AC voltage (Voltage 1, 2 and 3).
+
+### CT Clamps or Current Transformers
+
+ADC's measure only voltage, so the electrical current, that is produced by the CT Clamp, or Current Transformer, needs to be 'converted' into a voltage through what is called a Burden resistor. 
+
+The IPEM, and EPEM, series all have Burden resistors on the boards, (and NOT in the CT Clamp), which means that the cable from the CT Clamp, or Current Transformer, carries only low level current.   
+
+#### Ratings
+
+Due to the design nature of CT Clamps, they contain a ferrite core inside.  This ferrite core provides high accuracy for energy measurements from 0 to around 100A (although higher currents clamps are available).
+
+It is important to use a correctly rated CT clamp. A 100A clamp can be used to measure very low currents, up to 100A.  
+
+A 20A CT clamp, for example, can measure very low currents, up to 20A.  Measuring higher current will cause saturation of the ferrite core and incorrect measurements.  For this reason, 100A CT clamps are ideal for most installations.
+
+#### Cables
+
+CT Clamps cable is typically around 1M in length.
+
+Current can travel over long cables, which means you can safely extend the CT Cable up to around 100 metres.
+
+The ideal cable, if available, is twisted pairs, as you would find in standard networking CAT5e cable.  You can even use one pair for each CT clamp.  Thus a single CAT5e cable with it's four twisted pairs, allows you to connect four CT clamps.
+
+If you are able to use CAT5e Screened, this would also help keep away any stray electrical  (electromagnetic), noise.  It also helps to stop the cables acting like long antennas.
+
+### Rogowski Coils
+
+Unlike most CT Clamps, which are effectively transformers, Rogowski Coils are open air-cored loops.
+
+Rogowski Coils directly produce a voltage proportional to the rate of change of the primary current.  This is known as *di/dt*.
+
+#### Ratings
+
+The open-loop nature of Rogowski coils makes them more prone to electromagnetic interference, potentially affecting measurement accuracy.  
+
+The open-loop nature of Rogowski coils, and lack of magnetic core, also means they do not saturate at high currents (unlike CT clamps).  This makes them ideal for very high current monitoring and fault monitoring.
+
+Flexible Rogowski coils have very low internal resistance and the voltage output is low level.  For this reason, no Burden resistors are used and the ATM90E36 ADC directly measures the Rogowski voltage.
+
+#### Cables
+
+Rogowski coil cables are typically up to around 5 metres. 
+
+It is possible to extend the cables, using shielded twisted pair cables and ideally using low resistance, butt splice, inline, connectors.
+
+Cable lengths up to around 50 metres are shown but this depends on the installation.
+
 ### Deriving Power 
 
 In order to derive the Power (P), you need both Current (I) and Voltage (V).  Power is measure in Watts.
@@ -25,6 +80,7 @@ If you find that import and export values are the wrong way, simply either rever
 The same applies to when measuring split, or three phase supplies.   You need to measure BOTH the current and voltages on EACH phase.  So that the align with each other.
 
 ![Sinewave Plot](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AC%20Three%20Phase%20Sinewave%20Plot.jpg)
+
 
 ### CT (Current Transformer) - Home and Office
 
