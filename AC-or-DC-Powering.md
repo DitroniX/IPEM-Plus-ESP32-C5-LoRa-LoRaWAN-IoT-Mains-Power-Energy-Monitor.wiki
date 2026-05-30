@@ -20,6 +20,8 @@ All supplies are individually Schottky Diode Protected.
 Fitting the ‘AC to DC’ Jumper allows the IPEM Plus to be powered from either:
 AC V1, DC or USB.
 
+**NOTE**: If two, split or three phase AC inputs are used.  Then leave the V1-V2 and V2-V3 jumpers OFF!  AC power will be taken from V1 only.
+
 
 ![IPEM Plus - AC - DC Power](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20-%20AC%20-%20DC%20Power.png)
 
