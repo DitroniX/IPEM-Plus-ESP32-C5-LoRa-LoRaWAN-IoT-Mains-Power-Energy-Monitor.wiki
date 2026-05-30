@@ -3,8 +3,8 @@ The **IPEM Plus** is able to be powered from either AC or DC.
 ## Power Options
 
  - DC supply can be from either:
-	 - USB 5V (VBUS)
-	 - DC input via the Terminal Block
+	 - USB (5V VBUS)
+	 - DC input via the Terminal Block (5-20V)
 
  - AC supply can be from the AC V1 Terminal Block, to Ground.
 	 - 9 to 19V AC RMS
