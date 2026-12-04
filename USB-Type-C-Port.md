@@ -8,7 +8,7 @@ Either USB Port can also power 5V to the board.
 
  - This connection provides a standard Com port and allows for development, flashing and serial monitoring
    
- - This port maybe used to provide 5V power to the board, as well as for flashing applications to the ESP32-C6 chip
+ - This port may be used to provide 5V power to the board, as well as for flashing applications to the ESP32-C6 chip
    
  - A CH343P UART provides the interface between the ESP32-C6 and the UART Com Port
    
@@ -17,7 +17,7 @@ Either USB Port can also power 5V to the board.
  -  Fast upload speed of 921,600 Baud
 
    
- -  This port maybe used at the same time as an External high voltage DC input and is protected by diodes
+ -  This port may be used at the same time as an External high voltage DC input and is protected by diodes
 
  -  This **IPEM Plus** is DEVKIT interface compliant in Arduino IDE and PlatformIO as an [ESP32 C5 DevKitM 1](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitm-1/user_guide.html#getting-started)
 
