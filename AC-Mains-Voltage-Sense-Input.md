@@ -25,11 +25,11 @@ Most users use a Bell Transformer, such as a GreenBrook DAT01A. or TLC TC TR7.  
 
 ### Jumpers
 
-[Jumpers](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations) are used to configure the type of Voltage and current use.
+[Jumpers](https://ditronix.github.io/projects/ipem-plus/Jumper-Configurations.html) are used to configure the type of Voltage and current use.
 
 ## AC Current
 
-[AC Current Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring)
+[AC Current Monitoring](https://ditronix.github.io/projects/ipem-plus/AC-Current-and-Power-Monitoring.html)
 
 ## Inputs
 
@@ -67,7 +67,7 @@ This is the typical house or office, where you have a single phase supply.
 
 In this 'mode' the board is able to monitor three separate circuits, all on the same phase.  An example is the house, inverter and garage.
 
-For Single phase to be correctly measured, you will need to use the [DIP Switches](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Jumper-Settings-and-Testing).
+For Single phase to be correctly measured, you will need to use the [DIP Switches](https://ditronix.github.io/projects/epem/Jumper-Settings-and-Testing.html).
 
 
 ### **Connections**
