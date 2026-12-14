@@ -4,7 +4,7 @@ Both USB Interfaces provide a COM port on the host PC and either can be used for
 
 Either USB Port can also power 5V to the board.
 
-# **UART Com Port**
+# UART Com Port
 
  - This connection provides a standard Com port and allows for development, flashing and serial monitoring
    
