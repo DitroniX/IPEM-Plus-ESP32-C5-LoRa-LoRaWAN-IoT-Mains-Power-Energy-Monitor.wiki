@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-06-30 - IPEM Plus now is stock.
 
--   26-06-05 - More on order and in production. ETA circa 20th June.
-
 ## Repository update history
+
+-   26-06-05 - More on order and in production. ETA circa 20th June.
 
 -   26-06-04 - First production came in and pre-orders went stright out. Really pleased with the board.
 
