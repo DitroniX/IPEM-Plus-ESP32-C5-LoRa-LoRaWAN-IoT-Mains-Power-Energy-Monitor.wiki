@@ -20,3 +20,7 @@ Control of the TMP102 is via I2C.  The address is 0x4A.
 The /Alert output, from the TMP102 Pin 3, is connected to a Test Point.  This is pulled HIGH by default.
 
 This outputs primary function is an Active LOW Output upon a preset temperature Alert.
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
