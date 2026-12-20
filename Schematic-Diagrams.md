@@ -1,3 +1,15 @@
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+
+<a href="https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/ipem-plus-Board-Devices-and-Interfaces-1.2606.104P-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM Plus — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ipem-plus-Board-Devices-and-Interfaces-1.2606.104P-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ipem-plus-Board-Devices-and-Interfaces-1.2606.104P-r2.png" alt="IPEM Plus board devices and interfaces diagram" /></a>
+
+Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+<!-- board-diagram:end -->
+
 #### This is the IPEM Plus Schematic Diagram
 
 ![IPEM Plus Schematic](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ESP32-C5%20SX1262%20E22-900M22S%20LoRa%201.2606.104P%20Schematic%20pg1.png)
@@ -13,3 +25,10 @@
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
+
+
+<!-- reviewed-schematic-pdfs:start -->
+## Reviewed schematic PDF downloads
+
+- [IPEM Plus — 1.2606.104P](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ESP32-C5%20SX1262%20E22-900M22S%20LoRa%201.2606.104P%20Schematic.pdf)
+<!-- reviewed-schematic-pdfs:end -->
