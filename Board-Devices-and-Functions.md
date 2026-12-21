@@ -39,7 +39,7 @@ The fitted components, selected jumpers, and board revision determine the availa
 ## Interface and component references
 
 - [24C64 EEPROM](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/24C64-EEPROM)
-- [RS‐485](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/RS%E2%80%90485)
+- [RS-485](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/RS-485)
 - [Schematic Diagrams](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Schematic-Diagrams)
 - [TMP102 Temperature Sensor](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/TMP102-Temperature-Sensor)
 
