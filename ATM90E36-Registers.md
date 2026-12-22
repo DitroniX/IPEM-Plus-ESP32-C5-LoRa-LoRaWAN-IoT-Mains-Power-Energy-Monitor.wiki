@@ -12,11 +12,11 @@ Any errors, omissions and comments welcomed
 
 ## IPEM Plus ATM90E36 Registers
 
-### [XLS](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ATM90E32%20ATM90E36%20Registers.xlsx) (Excel Spreadsheet)
+### [XLS](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Registers/IPEM%20Plus%20ATM90E32%20ATM90E36%20Registers.xlsx) (Excel Spreadsheet)
 
 Use the [download raw file] to save the XLS file locally.
 
-### [PDF View](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ATM90E36%20Registers.pdf) (Formatted for A3 Landscape).
+### [PDF View](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Registers/IPEM%20Plus%20ATM90E36%20Registers.pdf) (Formatted for A3 Landscape).
 
 #  Updates
 - 260410 Updated for IPEM Plus and ATM90E36

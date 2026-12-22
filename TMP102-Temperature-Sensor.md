@@ -9,7 +9,7 @@ The **IPEM Plus** includes a Texas Instruments TMP102.
 
 ### Datasheet
 
-[TMP102 Datasheet](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102%20Temperature%20Sensor%20Datasheet.pdf)
+[TMP102 Datasheet](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Datasheets/TMP102%20Temperature%20Sensor%20Datasheet.pdf)
 
 ### I2C
 

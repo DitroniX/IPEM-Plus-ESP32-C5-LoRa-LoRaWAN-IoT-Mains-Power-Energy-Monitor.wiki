@@ -1,6 +1,6 @@
 IPEM Plus monitors AC current on supported channels using an external sensor. Use the sensor and current-input settings for your board revision.
 
-![IPEM Plus - Current Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20-%20Current%20Monitoring.png)
+![IPEM Plus - Current Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20Plus%20-%20Current%20Monitoring.png)
 
 ## Current Measurement and Cables
 

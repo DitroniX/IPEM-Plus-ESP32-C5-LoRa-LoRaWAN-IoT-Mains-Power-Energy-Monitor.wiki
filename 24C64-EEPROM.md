@@ -14,7 +14,7 @@ The **IPEM Plus** includes a 24C64 (P24C64C), EEPROM
 
 ### Datasheet
 
-[P24C64C Datasheet](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/P24C64C%20EEPROM%20Datasheet.pdf)
+[P24C64C Datasheet](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Datasheets/P24C64C%20EEPROM%20Datasheet.pdf)
 
 ### I2C
 

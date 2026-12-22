@@ -1,6 +1,6 @@
-![Lora Topology Overview](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20Lora%20Topology%20Overview.png)
+![Lora Topology Overview](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/DitroniX.net%20Lora%20Topology%20Overview.png)
 
-[PDF Diagram](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20Lora%20Topology%20Overview.pdf)
+[PDF Diagram](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/DitroniX.net%20Lora%20Topology%20Overview.pdf)
 
 # Which Lora / LoRaWAN Network?
 

@@ -9,7 +9,7 @@ Use Arduino IDE to compile and upload example sketches for **IPEM Plus**.
 
 [Espressif installation instructions](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html)
 
-![](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Arduino%20IDE%20ESP32-C5%20Board%20and%20Port.png)
+![](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Guides/Arduino%20IDE%20ESP32-C5%20Board%20and%20Port.png)
 
 ### COM Serial Port Monitor
 
@@ -33,7 +33,7 @@ Under **Tools → Board**, choose a profile for the **ESP32-C5**. Use the profil
 	 
  1. ESP32C5 Dev Board
 
-![](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Arduino%20ESP32C5%20Dev%20Selection.png)
+![](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Guides/Arduino%20ESP32C5%20Dev%20Selection.png)
 
 ### Verify, upload and monitor
 

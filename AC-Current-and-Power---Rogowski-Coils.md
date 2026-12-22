@@ -48,7 +48,7 @@ At **2× analogue PGA**, the ATM90E36A differential input ceiling is **360 mV RM
 
 ### Flexible Rogowski coil
 
-![Meatrol MRC-36, MRC-24 and MRC-16 flexible Rogowski coils, left to right](https://raw.githubusercontent.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/main/Datasheets%20and%20Information/Meatrol-MRC-coils-cropped.svg)
+![Meatrol MRC-36, MRC-24 and MRC-16 flexible Rogowski coils, left to right](https://raw.githubusercontent.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/main/Images/Meatrol-MRC-coils-cropped.svg)
 
 *Meatrol flexible Rogowski coils, left to right: MRC-36, MRC-24, and MRC-16.*
 

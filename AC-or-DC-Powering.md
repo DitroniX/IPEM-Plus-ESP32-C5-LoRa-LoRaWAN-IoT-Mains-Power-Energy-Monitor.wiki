@@ -23,6 +23,6 @@ AC V1, DC or USB.
 **NOTE**: If two, split or three phase AC inputs are used.  Then leave the V1-V2 and V2-V3 jumpers OFF!  AC power will be taken from V1 only.
 
 
-![IPEM Plus - AC - DC Power](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20-%20AC%20-%20DC%20Power.png)
+![IPEM Plus - AC - DC Power](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20Plus%20-%20AC%20-%20DC%20Power.png)
 
 Further information and discussion can also be found in the [AC Powering of IPEM Boards](https://github.com/DitroniX/DitroniX/discussions/8) 

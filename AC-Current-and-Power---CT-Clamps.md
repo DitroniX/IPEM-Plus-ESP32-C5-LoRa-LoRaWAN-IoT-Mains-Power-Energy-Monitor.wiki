@@ -329,4 +329,4 @@ For a two-scale 0–100 A example and a low-voltage bench sweep, see [ATM90E36A 
 
 ## Installation example
 
-![IPEM Plus with YHDC SCT-013 100A-50mA](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20CT%20Clamp%20connected%20to%20Consumer%20Unit%20Tails.jpg)
+![IPEM Plus with YHDC SCT-013 100A-50mA](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20Plus%20CT%20Clamp%20connected%20to%20Consumer%20Unit%20Tails.jpg)

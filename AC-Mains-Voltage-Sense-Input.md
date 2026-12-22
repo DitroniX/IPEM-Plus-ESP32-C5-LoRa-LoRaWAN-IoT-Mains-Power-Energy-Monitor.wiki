@@ -44,7 +44,7 @@ AC Voltage Input Connections are:
 * 3 - Phase 3
 * COM - Common
 
-![](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AC%20Three%20Phase%20Sinewave%20Plot.jpg)
+![](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/AC%20Three%20Phase%20Sinewave%20Plot.jpg)
 
 ### **AC Voltage**
 
@@ -59,9 +59,9 @@ See [AC Mains Voltage Transformers](AC-Mains-Voltage-Transformers) for transform
 
 #### Transformer connection diagram
 
-![Transformer Connections](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20AC%20Input.png)
+![Transformer Connections](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20Plus%20AC%20Input.png)
 
-[Transformer Connections PDF](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20AC%20Input.pdf)
+[Transformer Connections PDF](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20Plus%20AC%20Input.pdf)
 
 ##  Single Phase
 

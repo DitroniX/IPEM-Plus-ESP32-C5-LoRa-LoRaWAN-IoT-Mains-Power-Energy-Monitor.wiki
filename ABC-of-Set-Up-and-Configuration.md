@@ -3,7 +3,7 @@
 
 # Connections
 
-![IPEM Plus Connections](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM-Plus-Terminal-Connections.png)
+![IPEM Plus Connections](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20Plus%20-%20Terminal%20Connections.png)
 
 # Jumpers
 
@@ -26,9 +26,9 @@ In order to accurately monitor both the AC Voltage and Current, the **IPEM Plus*
 
 The **IPEM Plus** board interfaces the ATM90E36, at the correct electrical levels, in order that it performs with the accuracy of your property electric meter.  Data is then collected via the ESP32-C5 and sent out, via [Wi-Fi](https://ditronix.github.io/projects/ipem-plus/Wireless-Radio.html) or [LoRa](https://ditronix.github.io/projects/ipem-plus/LoRa-Direct-to-Satellite.html), to your Home Automation, or other IoT system in use.
 
-![ATM90E36](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/ATM90E36A%20Background.png)
+![ATM90E36](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/ATM90E36A%20Background.png)
 
-[ATM90E36 Datasheet](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+[ATM90E36 Datasheet](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Datasheets/Atmel%20M90E36A%20Datasheet%20(Annotated).pdf)
 
 # AC Inputs
 
@@ -85,7 +85,7 @@ Separate AC inputs are used for each phase, so you need to use [V1, V2 and V3](h
 
 Four Current inputs are provided and each are configured via [PCB Jumpers](https://ditronix.github.io/projects/ipem-plus/Jumper-Configurations.html), to configure the type of current sensor.
 
-![IPEM PLus Mains Current Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/raw/main/Datasheets%20and%20Information/IPEM%20Plus%20-%20Current%20Monitoring.png)
+![IPEM PLus Mains Current Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/raw/main/Documents/Diagrams/IPEM%20Plus%20-%20Current%20Monitoring.png)
 
 ### Current Clamp or Rogowski Cables
 
