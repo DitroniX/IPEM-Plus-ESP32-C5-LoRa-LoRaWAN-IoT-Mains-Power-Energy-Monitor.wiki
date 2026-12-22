@@ -22,5 +22,3 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
-
-
