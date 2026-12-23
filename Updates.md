@@ -1,5 +1,9 @@
 # Updates to the IPEM Plus project
 
+<!-- ditronix-updates-introduction -->
+This page tracks updates to IPEM Plus, including board revisions, releases and availability.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
