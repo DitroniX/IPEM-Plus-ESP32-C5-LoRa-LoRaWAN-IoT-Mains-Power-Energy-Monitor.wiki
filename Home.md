@@ -1,10 +1,26 @@
-Welcome to the IPEM Plus - ESP32-C5 | ATM90E36 | LoRa | IoT Mains Power Energy Monitor wiki!
+# IPEM Plus
+
+<!-- ditronix-project-overview -->
+IPEM Plus combines ESP32-C5 processing and ATM90E36 metering with wireless, LoRa and RS-485 connectivity for mains energy-monitoring projects.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Getting started](https://docs.ditronix.net/projects/ipem-plus/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-plus/Jumper-Configurations) · [Board devices](https://docs.ditronix.net/projects/ipem-plus/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/ipem-plus/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/ipem-plus/Updates) · [Discussions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Metering | ATM90E36 for single-phase, split-phase and three-phase monitoring. |
+| Sensors | CT clamp or Rogowski current inputs. |
+| Connectivity | ESP32-C5 wireless networking, LoRa and RS-485. |
+| Peripherals | ADC inputs, real-time clock and display expansion ports. |
+| Development | Firmware examples and installation-specific jumper settings. |
+<!-- /ditronix-project-at-a-glance -->
 
 [CT Clamps](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps) · [Rogowski Coils](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils) · [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
 
